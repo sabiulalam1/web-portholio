@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* common styles */
+.common-btn{
+    background-color: #fd6e0a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    border: none;
+    cursor: pointer;
+}
+
+.outline-btn{
+    background-color: white;
+    color: #fd6e0a;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    border: 2px solid #fd6e0a;
+    cursor: pointer;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.logo{
+    font-weight: bold;
+}
+
+.logo-r{
+    color: #fd6e0a;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    gap: 10px;
+    align-items: center;
+
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* hero-section styles */
+
+.hero-parent-root{
+     background-color: #fff8f3;
+}
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+   
+}
+.hero-left-p-1{
+    
+    font-size: 28px;
+    /* margin-bottom: 20px; */
+    font-weight: 600;
+}
+.hero-left h2{
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 10px;
+   
+}
+.hero-left-btn-parent{
+   margin-top: 15px;
+}
+
+
+
+/* About us css */
+
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 80px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 10px 0;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.about-box-parent .box{
+    background-color: #fff8f3;
+
+}
+
+
+/* what i do section css */
+
+
+.what-i-do-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-i-do-card-comtainer{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.what-i-do-card-comtainer .what-i-do-card{
+    border: 2px solid #fd6e0a;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+}
+.what-i-do-card-comtainer .what-i-do-card h2{
+    margin: 10px;
+}
+.what-i-do-card-comtainer .what-i-do-card p{
+    color: #757575;
+    font-size: 15px;
+}
